@@ -1,0 +1,7 @@
+**Sensore**
+
+asdasdad
+
+**Centralina**
+
+asdasdsadad
